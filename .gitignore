@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+.env
+
+# Azure Functions
+surfaces/function/bin/
+surfaces/function/obj/
+surfaces/function/.python_packages/
+surfaces/function/core/
+surfaces/function/*.zip

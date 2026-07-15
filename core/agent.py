@@ -19,7 +19,7 @@ from pathlib import Path
 
 from agent_framework import Agent
 from agent_framework_foundry import FoundryChatClient
-from azure.identity import DefaultAzureCredential
+from azure.identity import ManagedIdentityCredential 
 
 from core.env import load_env
 from core.observability import setup_observability
@@ -41,7 +41,7 @@ def _load_instructions(sharepoint_site: str) -> str:
 def create_agent(
     graph_access_token: str | None = None,
     *,
-    credential: DefaultAzureCredential | None = None,
+    credential: ManagedIdentityCredential  | None = None,
 ) -> Agent:
     """Build a configured Multiplex IQ agent.
 
@@ -53,7 +53,7 @@ def create_agent(
             scoped to the ``SHAREPOINT_SITE``; otherwise only the Genie tools
             are registered.
         credential: Azure credential for the Foundry model. Defaults to
-            :class:`DefaultAzureCredential`.
+            :class:`ManagedIdentityCredential`.
 
     Returns:
         A ready-to-run :class:`agent_framework.Agent`.
@@ -76,7 +76,7 @@ def create_agent(
     client = FoundryChatClient(
         project_endpoint=os.environ["FOUNDRY_PROJECT_ENDPOINT"],
         model=os.environ["FOUNDRY_MODEL"],
-        credential=credential or DefaultAzureCredential(),
+        credential=credential or ManagedIdentityCredential(),
     )
 
     return Agent(

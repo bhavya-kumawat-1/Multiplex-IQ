@@ -1,0 +1,22 @@
+# Azure Functions
+bin/
+obj/
+appsettings.json
+local.settings.json
+.python_packages/
+__azurite_db*__.json
+__blobstorage__/
+__queuestorage__/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Build/output
+*.zip
+dist/
+build/

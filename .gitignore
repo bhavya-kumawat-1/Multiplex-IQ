@@ -16,3 +16,5 @@ surfaces/function/obj/
 surfaces/function/.python_packages/
 surfaces/function/core/
 surfaces/function/*.zip
+surfaces/function/.vscode/
+

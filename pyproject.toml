@@ -1,7 +1,7 @@
 [project]
 name = "multiplex-iq-agent-bench"
 version = "0.1.0"
-description = "Add your description here"
+description = "Multiplex IQ - a bid intelligence agent grounded in Databricks Genie and SharePoint, built on the Microsoft Agent Framework and Azure AI Foundry."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

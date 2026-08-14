@@ -3,9 +3,9 @@
 requiredVersions:
     extensions:
         azure.ai.agents: '>=1.0.0-beta.4'
-name: agent-framework-agent-with-local-tools-responses
+name: multiplex-iq-hosted-agent
 services:
-    agent-framework-agent-with-local-tools-responses:
+    multiplex-iq-hosted-agent:
         project: src/agent-framework-agent-with-local-tools-responses
         host: azure.ai.agent
         language: python
@@ -42,13 +42,13 @@ services:
                 - Azure AI AgentServer
                 - Responses Protocol
                 - Streaming
-        name: agent-framework-agent-with-local-tools-responses
+        name: multiplex-iq-hosted-agent
         protocols:
             - protocol: responses
               version: 2.0.0
     ai-project:
         host: azure.ai.project
         deployments: []
-        endpoint: https://multiplex-iq-hosted-resource.services.ai.azure.com/api/projects/multiplex-iq-hosted
+        endpoint: https://multiplex-iq-foundry-resource.services.ai.azure.com/api/projects/multiplex-iq-project
 infra:
     provider: microsoft.foundry
